@@ -4,7 +4,15 @@ from ultralytics import YOLO
 from PIL import Image
 import numpy as np
 
+import sys
+import streamlit as st
 
+st.write("Python Version:", sys.version)
+st.write("Python Executable:", sys.executable)
+
+import cv2
+
+st.write("OpenCV Version:", cv2.__version__)
 st.set_page_config(
 	page_title="YOLO Object Detection",
 	page_icon="",
